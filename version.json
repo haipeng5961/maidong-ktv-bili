@@ -1,15 +1,15 @@
 {
-    "versionCode":  56,
-    "versionName":  "2.2.1-bili",
-    "title":  "麦动 KTV 2.2.1-bili",
-    "notes":  "新增 AI 纯伴奏自动拉取与无缝一键切原唱/伴奏（NAS 永久缓存 + 主机 RTX GPU 实时分离回传）；修复小米盒子手机端 /api/v1/state 轮询偶发阻塞",
-    "apkName":  "maidong-ktv-2.2.1-bili.apk",
-    "apkUrl":  "https://ktv.solertec.top/download/v2.2.1-bili/maidong-ktv-2.2.1-bili.apk",
+    "versionCode":  57,
+    "versionName":  "2.2.2-bili",
+    "title":  "麦动 KTV 2.2.2-bili",
+    "notes":  "支持 AI 纯伴奏自动拉取与无缝一键切原唱/伴奏（NAS 永久缓存 + 主机 RTX GPU 实时分离回传）；伴奏独立目录存放防误扫；修复小米盒子 /api/v1/state 轮询阻塞",
+    "apkName":  "maidong-ktv-2.2.2-bili.apk",
+    "apkUrl":  "https://ktv.solertec.top/download/v2.2.2-bili/maidong-ktv-2.2.2-bili.apk",
     "backupUrls":  [
-                       "https://ktv.solertec.top/maidong-ktv-2.2.1-bili.apk",
-                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.1-bili/maidong-ktv-2.2.1-bili.apk"
+                       "https://ktv.solertec.top/maidong-ktv-2.2.2-bili.apk",
+                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.2-bili/maidong-ktv-2.2.2-bili.apk"
                    ],
-    "sha256":  "8da2ad1f54e0cd827a23f14416c9903aeb4b39d0de185ee06571cdb3c3cfc7c3",
-    "size":  21948423,
-    "publishedAt":  "2026-12-31T02:09:42+08:00"
+    "sha256":  "3fbc252c8fe617c3f0f3f434fa569087fa8c13df5d6a693f36a21a45b4e8570c",
+    "size":  21948391,
+    "publishedAt":  "2026-12-31T02:12:33+08:00"
 }
