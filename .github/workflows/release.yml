@@ -1,0 +1,20 @@
+name: Publish APK Release
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          APK=$(ls -1 maidong-ktv-*.apk | head -n 1)
+          gh release delete "$TAG" --yes 2>/dev/null || true
+          gh release create "$TAG" "$APK" version.json --title "麦动 KTV ${TAG#v}" --notes-file README.md

@@ -1,0 +1,15 @@
+{
+    "versionCode":  54,
+    "versionName":  "2.1.1-bili",
+    "title":  "麦动 KTV 2.1.1-bili",
+    "notes":  "首发公网免翻墙自动更新版本：纯单机 B 站曲库、伴奏/原唱双模式搜歌、抗 412 与 302 跳转修复、NAS + Cloudflare Worker 双源自动同步升级",
+    "apkName":  "maidong-ktv-2.1.1-bili.apk",
+    "apkUrl":  "https://ktv.solertec.top/download/v2.1.1-bili/maidong-ktv-2.1.1-bili.apk",
+    "backupUrls":  [
+                       "https://ktv.solertec.top/maidong-ktv-2.1.1-bili.apk",
+                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.1.1-bili/maidong-ktv-2.1.1-bili.apk"
+                   ],
+    "sha256":  "fb603888f28bb1cddf7fd705480c5359186f4dcfd6b8159ed6b62f76b080874a",
+    "size":  21946116,
+    "publishedAt":  "2026-12-30T21:36:57+08:00"
+}
