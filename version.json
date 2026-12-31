@@ -1,15 +1,15 @@
 {
-    "versionCode":  58,
-    "versionName":  "2.2.3-bili",
-    "title":  "麦动 KTV 2.2.3-bili",
-    "notes":  "新增家庭双轨曲库专属歌单与搜歌置顶命中（已拆伴奏曲目排第1）；新增冷门/声乐曲目纯原词智能回退搜索，彻底解决冷门歌搜不到",
-    "apkName":  "maidong-ktv-2.2.3-bili.apk",
-    "apkUrl":  "https://ktv.solertec.top/download/v2.2.3-bili/maidong-ktv-2.2.3-bili.apk",
+    "versionCode":  59,
+    "versionName":  "2.2.4-bili",
+    "title":  "麦动 KTV 2.2.4-bili",
+    "notes":  "修复小米盒子等无内置麦克风设备因 AudioRecord 空指针引发的原生 SIGSEGV 闪退，优化外接麦热插拔按需激活逻辑",
+    "apkName":  "maidong-ktv-2.2.4-bili.apk",
+    "apkUrl":  "https://ktv.solertec.top/download/v2.2.4-bili/maidong-ktv-2.2.4-bili.apk",
     "backupUrls":  [
-                       "https://ktv.solertec.top/maidong-ktv-2.2.3-bili.apk",
-                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.3-bili/maidong-ktv-2.2.3-bili.apk"
+                       "https://ktv.solertec.top/maidong-ktv-2.2.4-bili.apk",
+                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.4-bili/maidong-ktv-2.2.4-bili.apk"
                    ],
-    "sha256":  "adef1147d2e911e97ebf1aa6dcd5c03a4efe7a5989e8f2638cc34f3f914b0cf0",
-    "size":  21950518,
-    "publishedAt":  "2026-12-31T08:43:10+08:00"
+    "sha256":  "69862912914e1881fcea09b219003482a47d4b076c0d013d6f706b9792744d16",
+    "size":  21951478,
+    "publishedAt":  "2026-12-31T08:59:18+08:00"
 }
