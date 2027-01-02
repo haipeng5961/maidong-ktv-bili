@@ -1,15 +1,15 @@
 {
-    "versionCode":  61,
-    "versionName":  "2.2.6-bili",
-    "title":  "麦动 KTV 2.2.6-bili",
-    "notes":  "修复外网/手机热点搜歌遇 B 站 412 风控导致搜不出歌的问题：补齐 b_nut Cookie、自动回落家庭 NAS 家宽稳定代搜接口、禁止缓存空搜索结果并允许一键重试",
-    "apkName":  "maidong-ktv-2.2.6-bili.apk",
-    "apkUrl":  "https://ktv.solertec.top/download/v2.2.6-bili/maidong-ktv-2.2.6-bili.apk",
+    "versionCode":  62,
+    "versionName":  "2.2.7-bili",
+    "title":  "麦动 KTV 2.2.7-bili",
+    "notes":  "新增纯伴奏本地缓存 200MB 上限与 LRU 自动清理（收藏及自建歌单歌曲伴奏永久免清）；主视频空间不足时优先保留收藏歌曲并在极限容量下安全兜底，适配小米盒子小存储空间",
+    "apkName":  "maidong-ktv-2.2.7-bili.apk",
+    "apkUrl":  "https://ktv.solertec.top/download/v2.2.7-bili/maidong-ktv-2.2.7-bili.apk",
     "backupUrls":  [
-                       "https://ktv.solertec.top/maidong-ktv-2.2.6-bili.apk",
-                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.6-bili/maidong-ktv-2.2.6-bili.apk"
+                       "https://ktv.solertec.top/maidong-ktv-2.2.7-bili.apk",
+                       "https://github.com/haipeng5961/maidong-ktv-bili/releases/download/v2.2.7-bili/maidong-ktv-2.2.7-bili.apk"
                    ],
-    "sha256":  "4164b93c8260e0dd7ef693d504386929816705069508e8b001edad64f4917a2d",
-    "size":  21953834,
-    "publishedAt":  "2027-01-01T12:17:58+08:00"
+    "sha256":  "97c28e25f713b184b15acafdd84a1e359a375ff7f283ac580e734e24e8992e58",
+    "size":  21955179,
+    "publishedAt":  "2027-01-02T10:40:55+08:00"
 }
